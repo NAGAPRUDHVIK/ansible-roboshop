@@ -22,7 +22,7 @@
       loop: "{{ instances }}"
       register: ec2_output
     - name: print the ec2_output
-      anible.bultin.debug:
+      ansible.builtin.debug:
         msg : "{{ ec2_output }}"
   #creating the r53 records
     - name: creating r53 records

@@ -7,9 +7,9 @@
     sg_id: sg-0aaa3452a3c4c04da
     zone_id: "Z04767422VF1D2IK1A5UX"
     domain_name: "prudhvidevops.shop"
-  instances:
-    - mongodb
-    - mysql
+    instances:
+      - mongodb
+      - mysql
   tasks:
     - name: creating an ec2 instance
       amazon.aws.ec2_instance:

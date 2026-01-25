@@ -28,7 +28,7 @@
     - name: creating r53 records
       amazon.aws.route53:
         state: present
-        zone: "{{ zone_id }}"
+        zone: "{{ domain_nname }}"
         record: "{{ item.item}}.{{ domain_name }}"
         type: A
         ttl: 1
